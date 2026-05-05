@@ -12,21 +12,6 @@ uv sync
 
 此外需要安装 [vLLM](https://docs.vllm.ai/) 以启动本地推理服务。
 
-## 数据集
-
-评估所需的 JSONL 数据请从以下链接下载：
-
-https://huggingface.co/datasets/lhpku20010120/Data-Prep-Bench/tree/main/eval
-
-下载后将对应 domain 的 `.jsonl` 文件放入本项目的 `./data/` 目录即可，例如：
-
-```
-data/
-├── business.jsonl
-├── medicine.jsonl
-└── law.jsonl
-```
-
 ## 快速开始
 
 ```bash
