@@ -1,0 +1,123 @@
+{
+    "mmlu":{
+        "test_path": "datasets/mmlu/mmlu.json",
+        "language": "en",
+        "tasks": [
+            "sft"
+        ],
+        "process_fn": "process_mmlu_sft",
+        "answer_extraction_fn": "extract_mmlu_sft_answer",
+        "eval_fn": "eval_mmlu_stem",
+        "few_shot_prompt": "SFTMMLUPrompt"
+    },
+    "mmlu_pro":{
+        "test_path": "datasets/mmlu_pro/test.json",
+        "language": "en",
+        "tasks": [
+            "sft"
+        ],
+        "process_fn": "process_mmlu_pro",
+        "answer_extraction_fn": "extract_mmlu_pro_sft_answer",
+        "eval_fn": "eval_mmlu_stem",
+        "few_shot_prompt": "SFTSuperGPQAPrompt"
+    },
+    "gpqa_diamond":{
+        "test_path": "datasets/gpqa/gpqa_diamond.json",
+        "language": "en",
+        "tasks": [
+            "sft"
+        ],
+        "process_fn": "process_gpqa_sft",
+        "answer_extraction_fn": "extract_gpqa_sft_answer",
+        "eval_fn": "eval_mmlu_stem",
+        "few_shot_prompt": "SFTMMLUPrompt"
+    },
+    "gpqa_main":{
+        "test_path": "datasets/gpqa/gpqa_main.json",
+        "language": "en",
+        "tasks": [
+            "sft"
+        ],
+        "process_fn": "process_gpqa_sft",
+        "answer_extraction_fn": "extract_gpqa_sft_answer",
+        "eval_fn": "eval_mmlu_stem",
+        "few_shot_prompt": "SFTMMLUPrompt"
+    },
+    "super_gpqa":{
+        "test_path": "datasets/super_gpqa/super_gpqa.json",
+        "language": "en",
+        "tasks": [
+            "sft"
+        ],
+        "process_fn": "process_super_gpqa",
+        "answer_extraction_fn": "extract_super_gpqa_sft_answer",
+        "eval_fn": "eval_mmlu_stem",
+        "few_shot_prompt": "SFTSuperGPQAPrompt"
+    },
+    "ChemBench-multi-choise": {
+        "test_path": "datasets/chemistry/chembench/chemistry_multi_choise.json",
+        "language": "en",
+        "tasks": [
+            "sft"
+        ],
+        "process_fn": "process_ChemBench_multi_choise_sft",
+        "answer_extraction_fn": "extract_adaptive_mc_sft_answer",
+        "eval_fn": "eval_mmlu_stem",
+        "few_shot_prompt": "SFTSuperGPQAPrompt"
+    },
+    "ChemBench-str-match": {
+        "test_path": "datasets/chemistry/chembench/chemistry_str_match.json",
+        "language": "en",
+        "tasks": [
+            "sft"
+        ],
+        "process_fn": "process_ChemBench_str_match",
+        "answer_extraction_fn": "extract_math_few_shot_cot_answer",
+        "eval_fn": "eval_math",
+        "few_shot_prompt": "SFTMATH0ShotPrompt"
+    },
+    "piqa": {
+        "test_path": "datasets/physics/piqa/piqa_valid.json",
+        "language": "en",
+        "tasks": [
+            "sft"
+        ],
+        "process_fn": "process_piqa_sft",
+        "answer_extraction_fn": "extract_two_choice_sft_answer",
+        "eval_fn": "eval_mmlu_stem",
+        "few_shot_prompt": "SFTCSBenchAssertionPrompt"
+    },
+    "scibench-physics":{
+        "test_path": "datasets/physics/scibench_physics/scibench_physics.json",
+        "language": "en",
+        "tasks": [
+            "sft"
+        ],
+        "process_fn": "process_scibench_sft",
+        "answer_extraction_fn": "extract_scibench_sft_answer",
+        "eval_fn": "eval_scibench",
+        "few_shot_prompt": "SFTScibenchPrompt"
+    },
+    "scibench-chemistry":{
+        "test_path": "datasets/chemistry/scibench_chemistry/scibench_chemistry.json",
+        "language": "en",
+        "tasks": [
+            "sft"
+        ],
+        "process_fn": "process_scibench_sft",
+        "answer_extraction_fn": "extract_scibench_sft_answer",
+        "eval_fn": "eval_scibench",
+        "few_shot_prompt": "SFTScibenchPrompt"
+    },
+    "scibench-math":{
+        "test_path": "datasets/scibench/scibench_math.json",
+        "language": "en",
+        "tasks": [
+            "sft"
+        ],
+        "process_fn": "process_scibench_sft",
+        "answer_extraction_fn": "extract_scibench_sft_answer",
+        "eval_fn": "eval_scibench",
+        "few_shot_prompt": "SFTScibenchPrompt"
+    }
+}
